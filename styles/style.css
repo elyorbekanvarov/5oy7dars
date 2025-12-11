@@ -2,7 +2,16 @@
   --bg-white-color: #ffffff;
   --bg-pink-color: #fafafa;
   --text-black-color: #111517;
+  --text-white-color: #ffffff;
   --input-placeholder-color: #848484;
+}
+
+.dark-mode {
+  --bg-white-color: #2b3844;
+  --bg-pink-color: #202c36;
+  --text-black-color: #ffffff;
+  --text-white-color: #ffffff;
+  --input-placeholder-color: #ffffff;
 }
 
 @import url("https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@100;200;300;400;500;600;800;900&display=swap");
@@ -23,13 +32,6 @@ ol {
 }
 img {
   margin: 0;
-}
-
-.dark-mode {
-  --bg-white-color: #2b3844;
-  --bg-pink-color: #202c36;
-  --text-black-color: #ffffff;
-  --input-placeholder-color: #ffffff;
 }
 
 .container {
@@ -257,4 +259,105 @@ option {
 
 .closeEl {
   display: none;
+}
+.dark {
+  background: var(--text-black-color);
+  color: var(--bg-pink-color);
+}
+
+.dark .container,
+.dark .back-btn,
+.dark .detail-wrapper,
+.dark .border-tag {
+  background: var(--text-black-color);
+  color: var(--bg-pink-color);
+}
+
+.dark a {
+  color: var(--bg-pink-color);
+}
+
+.hidden {
+  display: none !important;
+}
+.details {
+  padding: 40px 0;
+}
+
+.back-btn {
+  display: inline-block;
+  padding: 8px 25px;
+  background: var(--bg-pink-color);
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+  border-radius: 6px;
+  margin: 30px 0;
+  color: var(--text-black-color);
+  font-size: 14px;
+}
+
+.detail-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 80px;
+  margin-top: 40px;
+}
+
+.detail-flag {
+  width: 45%;
+  height: auto;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+.detail-info {
+  width: 50%;
+}
+
+.detail-info h2 {
+  margin-bottom: 25px;
+  font-size: 32px;
+}
+
+.info-grid {
+  display: flex;
+  gap: 60px;
+  margin-bottom: 40px;
+}
+
+.info-grid p {
+  margin-bottom: 10px;
+}
+
+.border-box {
+  margin-top: 20px;
+}
+
+.borders {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+.border-tag {
+  background: var(--bg-white-color);
+  color: var(--text-black-color);
+  padding: 5px 18px;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+  border-radius: 5px;
+  font-size: 13px;
+}
+.dark-mode body,
+.dark-mode .container,
+.dark-mode .back-btn,
+.dark-mode .detail-wrapper,
+.dark-mode .border-tag,
+.dark-mode .detail-info p,
+.dark-mode .detail-info h2,
+.dark-mode strong {
+  color: var(--text-black-color);
+  background-color: var(--bg-white-color);
+}
+
+.dark-mode a {
+  color: var(--text-black-color);
 }
